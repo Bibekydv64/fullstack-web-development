@@ -439,16 +439,13 @@ Understand the differences between Flask and Django and independently build a st
 
 Do not assume Django is automatically more secure or scalable. Both frameworks require good architecture, testing, deployment and security practices.
 
----
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PART C — DATA ANALYTICS AND BUSINESS INTELLIGENCE
 
 # PHASE 5 — NUMPY
 
-**Duration: Weeks 19–20**
-
 ## Week 19 — NumPy Fundamentals
-
 ### Topics
 1. Array creation.
 2. Array properties.
@@ -502,14 +499,10 @@ Features:
 
 Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perform calculations and display the results on a website.
 
----
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PHASE 6 — PANDAS
-
-**Duration: Weeks 21–24**
-
 ## Week 21 — Pandas Fundamentals
-
 ### Topics
 1. Series.
 2. DataFrames.
@@ -607,7 +600,7 @@ Features:
 
 Convert messy business datasets into clean, meaningful analytical reports through a full-stack application.
 
----
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PHASE 7 — STATISTICS
 
@@ -742,7 +735,7 @@ Build a mathematical decision-support application.
 
 Important: Optimization results depend on assumptions and data quality. Interpolation estimates intermediate values; it does not automatically predict future demand.
 
----
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PHASE 9 — PLOTLY
 
@@ -804,12 +797,9 @@ Features:
 
 Build interactive data visualization applications using Python and Plotly.
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PHASE 10 — CHART.JS
-
-**Duration: Weeks 31–32**
-
 ## Week 31 — Chart.js Fundamentals
 
 ### Topics
@@ -875,13 +865,11 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 - Chart.js: Browser-side interactive dashboards.
 - You do not need both libraries in every project.
 
----
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PART D — PROFESSIONAL ANALYTICS APPLICATIONS
 
 # PHASE 11 — PROFESSIONAL BUSINESS INTELLIGENCE
-
-**Duration: Week 33–35**
 
 ## Week 33 — Project 12: Inventory & Sales Intelligence System
 
@@ -953,7 +941,7 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 
 Build three different analytical business applications demonstrating professional data processing, visualization and full-stack engineering.
 
----
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # PART E — QUANT TRADING ANALYTICS
 
@@ -1112,7 +1100,7 @@ Measure trading discipline and strategy performance using recorded evidence rath
 
 Use adequate samples, out-of-sample validation and realistic transaction costs. Historical results do not guarantee future performance.
 
----
+---=========================================================================================================================================================================
 
 # PART F — AI AGENTS AND OCTOPUS
 
