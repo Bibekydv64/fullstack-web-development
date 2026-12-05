@@ -235,6 +235,8 @@ Suitable client work:
 
 Do not claim production expertise yet.
 
+
+
 -----------------------------------------------------------START-FREELANCE-PROJECTS-----------------------------------------------------------------------------------
 
 PHASE 4 — Service layer architecture
@@ -675,6 +677,101 @@ FREELANCING EXPANSION
 You can target API development, third-party integrations and frontend/backend integration projects.
 
 ---
+
+hospital_management/
+│
+├── run.py
+├── config.py
+├── requirements.txt
+├── .env
+│
+├── app/
+│   ├── __init__.py
+│   ├── extensions.py
+│   │
+│   ├── core/
+│   │   ├── security.py
+│   │   ├── permissions.py
+│   │   ├── decorators.py
+│   │   ├── errors.py
+│   │   └── middleware.py
+│   │
+│   ├── modules/
+│   │
+│   │   ├── auth/
+│   │   │   ├── routes.py
+│   │   │   ├── services.py
+│   │   │   ├── repository.py
+│   │   │   ├── models.py
+│   │   │   └── templates/
+│   │   │       ├── login.html
+│   │   │       └── register.html
+│   │
+│   │   ├── patients/
+│   │   │   ├── routes.py
+│   │   │   ├── services.py
+│   │   │   ├── repository.py
+│   │   │   ├── models.py
+│   │   │   └── templates/
+│   │   │       ├── list.html
+│   │   │       ├── add.html
+│   │   │       ├── detail.html
+│   │   │       └── edit.html
+│   │
+│   │   ├── doctors/
+│   │   │   ├── routes.py
+│   │   │   ├── services.py
+│   │   │   ├── repository.py
+│   │   │   ├── models.py
+│   │   │   └── templates/
+│   │
+│   │   ├── appointments/
+│   │   │   ├── routes.py
+│   │   │   ├── services.py
+│   │   │   ├── repository.py
+│   │   │   ├── models.py
+│   │   │   └── templates/
+│   │
+│   │   ├── departments/
+│   │   ├── medical_records/
+│   │   ├── prescriptions/
+│   │   ├── pharmacy/
+│   │   ├── laboratory/
+│   │   ├── billing/
+│   │   ├── staff/
+│   │   ├── inventory/
+│   │   ├── reports/
+│   │   └── administration/
+│   │
+│   ├── shared/
+│   │   ├── validators/
+│   │   ├── utilities/
+│   │   ├── constants/
+│   │   └── exceptions/
+│   │
+│   ├── templates/
+│   │   ├── base.html
+│   │   ├── dashboard.html
+│   │   ├── errors/
+│   │   └── components/
+│   │
+│   └── static/
+│       ├── css/
+│       ├── js/
+│       └── images/
+│
+├── migrations/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── functional/
+│
+└── deployment/
+    ├── Dockerfile
+    ├── docker-compose.yml
+    └── nginx.conf
+
 
 FREELANCING ROADMAP SUMMARY
 
