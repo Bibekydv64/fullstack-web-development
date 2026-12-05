@@ -1,0 +1,706 @@
+FLASK ARCHITECTURE ROADMAP
+
+Beginner → Intermediate → Advanced → Freelance → REST API
+
+Technology stack
+
+- Frontend: HTML, CSS, Vanilla JavaScript
+- Backend: Python Flask
+- Database: MySQL
+- Database connection: mysql-connector-python
+- Database queries: Raw SQL
+- Testing: pytest
+- Deployment: Gunicorn + Nginx (when needed)
+
+---
+
+PHASE 1 — Single-file Flask architecture
+
+Level: Beginner
+
+Architecture
+
+student_management/
+│
+├── app.py
+│
+├── config.py
+│
+├── database/
+│   ├── connection.py
+│   └── schema.sql
+│
+├── routes/
+│   └── student_routes.py
+│
+├── templates/
+│   ├── base.html
+│   ├── dashboard.html
+│   ├── students.html
+│   ├── add_student.html
+│   ├── edit_student.html
+│   └── student_details.html
+│
+└── static/
+    ├── css/
+    │   └── style.css
+    │
+    └── js/
+        └── script.js
+
+File responsibilities
+
+- "app.py": Flask application, routes and basic logic.
+- "templates/": HTML pages.
+- "base.html": Shared HTML layout.
+- "static/css/": Styling.
+- "static/js/": Browser-side JavaScript.
+
+Architecture summary
+
+Everything happens inside "app.py". Flask receives requests, processes form data and returns HTML pages.
+
+You are learning how Flask connects the frontend with backend logic.
+
+Projects
+
+1. Student Management System — Add, view, update and delete students.
+2. Personal Expense Tracker — Add expenses, view records and calculate totals.
+
+Completion requirements
+
+- Understand Flask routes.
+- Understand GET and POST.
+- Understand form submission.
+- Connect HTML with Flask.
+- Build basic CRUD independently.
+
+---
+
+PHASE 2 — Multi-file Flask architecture
+
+Level: Beginner to Basic Intermediate
+
+Architecture
+
+library_management/
+│
+├── app.py
+│
+├── config.py
+│
+├── database/
+│   ├── connection.py
+│   └── schema.sql
+│
+├── routes/
+│   └── book_routes.py
+│
+├── templates/
+│   ├── base.html
+│   ├── dashboard.html
+│   ├── books.html
+│   └── add_book.html
+│
+└── static/
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── script.js
+
+File responsibilities
+
+- "app.py": Creates and runs the Flask application.
+- "config.py": Stores application configuration.
+- "database/connection.py": Creates MySQL connections.
+- "database/schema.sql": Defines database tables.
+- "routes/": Handles application URLs and requests.
+- "templates/": Contains HTML pages.
+- "static/": Contains CSS and JavaScript.
+
+Architecture summary
+
+You separate database connection code and routes from the main application file.
+
+Routes handle requests and execute SQL queries using the database connection.
+
+Projects
+
+1. Library Management System — Books, categories and book records.
+2. Contact Management System — Contacts, search and CRUD operations.
+
+Completion requirements
+
+- Understand Python imports.
+- Separate route files.
+- Connect Flask with MySQL.
+- Execute INSERT, SELECT, UPDATE and DELETE.
+- Use parameterized SQL queries.
+
+---
+
+PHASE 3 — Repository architecture
+
+Level: Basic Intermediate
+
+Architecture
+
+inventory_management/
+│
+├── app.py
+│
+├── config.py
+│
+├── database/
+│   ├── connection.py
+│   └── schema.sql
+│
+├── routes/
+│   └── product_routes.py
+│
+├── repositories/
+│   └── product_repository.py
+│
+├── templates/
+│   ├── base.html
+│   ├── dashboard.html
+│   ├── products.html
+│   └── add_product.html
+│
+├── static/
+│   ├── css/
+│   └── js/
+│
+└── tests/
+    └── test_products.py
+
+File responsibilities
+
+- "routes/": Receives HTTP requests and returns responses.
+- "repositories/": Contains SQL queries and database operations.
+- "database/": Handles database connections and schema.
+- "tests/": Tests application behavior.
+
+Architecture summary
+
+Now routes do not directly execute SQL queries.
+
+The route calls a repository function. The repository executes SQL and returns the result.
+
+Request flow:
+
+HTML Form
+    ↓
+Flask Route
+    ↓
+Repository
+    ↓
+MySQL Connector
+    ↓
+MySQL Database
+    ↓
+Repository Result
+    ↓
+Flask Route
+    ↓
+HTML Response
+
+This makes the application easier to maintain and extend.
+
+Projects
+
+1. Inventory Management System — Products, stock, suppliers and categories.
+2. Clinic Management System — Patients, appointments and patient records.
+
+Completion requirements
+
+- Independently design the folder structure.
+- Separate SQL from route logic.
+- Use parameterized queries.
+- Handle database errors.
+- Validate form data.
+- Test CRUD and edge cases.
+- Build and deploy a small application.
+
+FREELANCING START POINT
+
+You can begin applying for small freelance projects after Phase 3, provided you can independently build, test and deploy a working CRUD application.
+
+Suitable client work:
+
+- Small inventory systems.
+- Contact management systems.
+- Basic admin dashboards.
+- Small record management applications.
+
+Do not claim production expertise yet.
+
+---
+
+PHASE 4 — Service layer architecture
+
+Level: Intermediate
+
+Architecture
+
+task_management/
+│
+├── app.py
+├── config.py
+│
+├── database/
+│   ├── connection.py
+│   └── schema.sql
+│
+├── routes/
+│   └── task_routes.py
+│
+├── services/
+│   └── task_service.py
+│
+├── repositories/
+│   └── task_repository.py
+│
+├── templates/
+│   ├── base.html
+│   ├── dashboard.html
+│   └── tasks.html
+│
+├── static/
+│   ├── css/
+│   └── js/
+│
+└── tests/
+    ├── test_routes.py
+    └── test_services.py
+
+File responsibilities
+
+- "routes/": Handles HTTP requests.
+- "services/": Contains business rules and application logic.
+- "repositories/": Executes SQL queries.
+- "database/": Manages database connections.
+- "tests/": Tests different application layers.
+
+Architecture summary
+
+The service layer sits between routes and repositories.
+
+Example: When a user creates a task, the service checks whether the task data is valid and whether business rules are satisfied before calling the repository.
+
+Request flow:
+
+Frontend
+   ↓
+Route
+   ↓
+Service
+   ↓
+Repository
+   ↓
+Database
+
+Projects
+
+1. Task Management System — Tasks, deadlines, priorities and status.
+2. Sales Management System — Customers, products, sales and calculations.
+
+Completion requirements
+
+- Understand business logic.
+- Separate business rules from SQL.
+- Handle transactions.
+- Understand route-service-repository communication.
+- Test business rules independently.
+
+---
+
+PHASE 5 — Application Factory and Blueprint architecture
+
+Level: Intermediate to Advanced
+
+Architecture
+
+employee_management/
+│
+├── run.py
+├── config.py
+│
+├── app/
+│   ├── __init__.py
+│   ├── extensions.py
+│   │
+│   ├── database/
+│   │   └── connection.py
+│   │
+│   ├── modules/
+│   │   ├── employees/
+│   │   │   ├── routes.py
+│   │   │   ├── service.py
+│   │   │   └── repository.py
+│   │   │
+│   │   ├── departments/
+│   │   │   ├── routes.py
+│   │   │   ├── service.py
+│   │   │   └── repository.py
+│   │   │
+│   │   └── attendance/
+│   │       ├── routes.py
+│   │       ├── service.py
+│   │       └── repository.py
+│   │
+│   ├── templates/
+│   │   ├── base.html
+│   │   ├── dashboard.html
+│   │   └── employees/
+│   │
+│   └── static/
+│       ├── css/
+│       └── js/
+│
+└── tests/
+    ├── test_employees.py
+    └── test_departments.py
+
+File responsibilities
+
+- "run.py": Application entry point.
+- "app/__init__.py": Application factory and Blueprint registration.
+- "extensions.py": Shared Flask extensions, if required.
+- "modules/": Separates business features into modules.
+- Each module has its own routes, services and repositories.
+- "tests/": Tests application functionality.
+
+Architecture summary
+
+Instead of putting every feature in one routes folder, each business module has its own files.
+
+The application factory creates the Flask application and registers its Blueprints.
+
+For example, employee, department and attendance modules can be developed separately while belonging to one Flask application.
+
+Projects
+
+1. Employee Management System — Employees, departments, attendance and leave.
+2. Multi-branch Inventory System — Branches, stock, suppliers and transactions.
+
+Completion requirements
+
+- Understand Flask application context.
+- Understand application factory.
+- Understand Blueprints.
+- Organize multiple modules.
+- Handle shared database access.
+- Understand configuration separation.
+
+FREELANCING EXPANSION
+
+After Phase 5, target medium-sized freelance projects.
+
+Examples:
+
+- Multi-module management systems.
+- Business admin portals.
+- Multi-branch inventory systems.
+- Employee and attendance systems.
+
+---
+
+PHASE 6 — Authentication, authorization and security
+
+Level: Advanced
+
+Architecture
+
+business_portal/
+│
+├── run.py
+├── config.py
+│
+├── app/
+│   ├── __init__.py
+│   │
+│   ├── security/
+│   │   ├── decorators.py
+│   │   ├── permissions.py
+│   │   └── password_utils.py
+│   │
+│   ├── modules/
+│   │   ├── auth/
+│   │   │   ├── routes.py
+│   │   │   ├── service.py
+│   │   │   └── repository.py
+│   │   │
+│   │   ├── users/
+│   │   │   ├── routes.py
+│   │   │   ├── service.py
+│   │   │   └── repository.py
+│   │   │
+│   │   └── employees/
+│   │       ├── routes.py
+│   │       ├── service.py
+│   │       └── repository.py
+│   │
+│   ├── database/
+│   │   └── connection.py
+│   │
+│   ├── templates/
+│   └── static/
+│
+└── tests/
+    ├── test_auth.py
+    └── test_permissions.py
+
+File responsibilities
+
+- "security/": Authentication and authorization helpers.
+- "auth/": Login, logout and registration.
+- "users/": User account management.
+- "employees/": Employee management.
+- "decorators.py": Protects restricted routes.
+- "permissions.py": Defines access rules.
+
+Architecture summary
+
+Authentication answers: Who are you?
+
+Authorization answers: What are you allowed to do?
+
+Example roles:
+
+- Admin: Full access.
+- Manager: Manage employees and attendance.
+- Employee: View permitted personal information.
+
+Projects
+
+1. Role-Based Employee Management System.
+2. Multi-user Business Management Portal.
+
+Completion requirements
+
+- Password hashing.
+- Secure login and logout.
+- Session management.
+- Role-based access control.
+- Input validation.
+- CSRF protection for forms.
+- Secure configuration and error handling.
+
+FREELANCING EXPANSION
+
+You can target role-based management systems after you can implement and test authentication and permissions correctly.
+
+---
+
+PHASE 7 — Production, testing and deployment
+
+Level: Advanced / Freelance Production
+
+Architecture
+
+production_project/
+│
+├── run.py
+├── config.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+│
+├── app/
+│   ├── __init__.py
+│   ├── security/
+│   ├── modules/
+│   ├── database/
+│   │   ├── connection.py
+│   │   └── transactions.py
+│   ├── templates/
+│   └── static/
+│
+├── tests/
+│   ├── test_routes.py
+│   ├── test_services.py
+│   └── test_repositories.py
+│
+├── database/
+│   ├── schema.sql
+│   ├── migrations/
+│   └── seed.py
+│
+└── deployment/
+    ├── Dockerfile
+    ├── docker-compose.yml
+    └── nginx.conf
+
+File responsibilities
+
+- "requirements.txt": Python dependencies.
+- ".env.example": Documents required environment variables.
+- "tests/": Automated testing.
+- "database/migrations/": Database schema changes.
+- "transactions.py": Transaction management.
+- "deployment/": Deployment configuration.
+
+Architecture summary
+
+You prepare the application to run reliably outside your development machine.
+
+You focus on:
+
+- Production configuration.
+- Database reliability.
+- Logging.
+- Error handling.
+- Testing.
+- Secure secrets.
+- Deployment and backups.
+
+Projects
+
+1. Production-ready Business Management System.
+2. Multi-user Inventory and Sales Platform.
+
+Completion requirements
+
+- Deploy an application to a server.
+- Configure production database access.
+- Test important application flows.
+- Handle errors and logs.
+- Protect secrets.
+- Understand database backups and recovery.
+- Document setup and deployment.
+
+FREELANCING EXPANSION
+
+At this stage, you can pursue more demanding business applications, provided your actual delivery experience supports the promises you make to clients.
+
+---
+
+PHASE 8 — Flask REST API architecture
+
+Level: Advanced / API Development
+
+Architecture
+
+employee_api/
+│
+├── run.py
+├── config.py
+│
+├── app/
+│   ├── __init__.py
+│   │
+│   ├── api/
+│   │   └── v1/
+│   │       ├── employee_routes.py
+│   │       ├── department_routes.py
+│   │       └── auth_routes.py
+│   │
+│   ├── schemas/
+│   │   ├── employee_schema.py
+│   │   └── department_schema.py
+│   │
+│   ├── services/
+│   │   ├── employee_service.py
+│   │   └── department_service.py
+│   │
+│   ├── repositories/
+│   │   ├── employee_repository.py
+│   │   └── department_repository.py
+│   │
+│   ├── security/
+│   │   └── authentication.py
+│   │
+│   └── database/
+│       └── connection.py
+│
+├── tests/
+│   └── test_employee_api.py
+│
+└── docs/
+    └── api_documentation.md
+
+File responsibilities
+
+- "api/v1/": Defines API endpoints.
+- "schemas/": Validates and serializes incoming and outgoing data.
+- "services/": Business logic.
+- "repositories/": SQL queries.
+- "security/": API authentication.
+- "docs/": API documentation.
+
+Architecture summary
+
+Traditional Flask applications often return HTML pages.
+
+REST APIs generally return JSON data.
+
+Example:
+
+Frontend / Mobile App / Postman
+              ↓
+       HTTP API Request
+              ↓
+       API Route
+              ↓
+       Authentication
+              ↓
+          Service
+              ↓
+        Repository
+              ↓
+          MySQL
+              ↓
+       JSON Response
+
+Projects
+
+1. Employee Management REST API — CRUD, authentication, pagination and filtering.
+2. Full-Stack Business Management Platform — HTML/CSS/JS frontend connected to Flask REST API.
+
+Completion requirements
+
+- GET, POST, PUT, PATCH and DELETE.
+- JSON request and response.
+- API validation.
+- Authentication and authorization.
+- HTTP status codes.
+- Pagination and filtering.
+- API testing.
+- API documentation.
+- Frontend API integration.
+
+FREELANCING EXPANSION
+
+You can target API development, third-party integrations and frontend/backend integration projects.
+
+---
+
+FREELANCING ROADMAP SUMMARY
+
+Phase| Freelance opportunity
+Phase 1| Learning and practice only
+Phase 2| Portfolio projects
+Phase 3| Start small CRUD freelance work
+Phase 4| More complex business logic
+Phase 5| Medium-sized management systems
+Phase 6| Role-based business applications
+Phase 7| Production-oriented projects
+Phase 8| REST API and integration work
+
+IMPORTANT RULES
+
+1. Do not jump to the next phase just because you completed the previous project.
+2. Build both projects in each phase independently.
+3. Draw the folder structure before writing code.
+4. Explain what each file does.
+5. Understand how files communicate.
+6. Use parameterized SQL queries.
+7. Test CRUD operations and edge cases.
+8. Never put database passwords directly into source code.
+9. Do not introduce unnecessary architecture patterns.
+10. Build working applications before claiming freelance readiness.
+
+My recommendation: Make Inventory Management System your first serious architecture assessment in Phase 3. You should be able to design its folder structure, database tables, request flow and CRUD operations without copying a tutorial.
+
+Your goal is not to memorize folder structures. Your goal is to understand why each file exists and when your application needs it.
