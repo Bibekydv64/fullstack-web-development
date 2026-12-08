@@ -2,26 +2,6 @@ FLASK ENGINEERING MASTERY ROADMAP
 
 Beginner → Intermediate → Advanced → Production Engineer
 
-Technology Stack
-
-- Backend: Python + Flask
-- Frontend: HTML + CSS + Vanilla JavaScript
-- Database: MySQL Connector → SQLAlchemy
-- Testing: Pytest
-- API: REST API
-- Deployment: Gunicorn + Nginx + Docker
-- Advanced: Redis + Celery
-
-Learning Philosophy
-
-Learn concepts → Understand internal working → Observe examples → Implement independently → Debug → Test → Build projects.
-
----
-
-PHASE 1 — FLASK FOUNDATIONS
-
-Level: Beginner
-
 Objective: Understand how Flask works and how websites communicate with the backend.
 
 Topics to Learn
@@ -84,7 +64,7 @@ What You Learn
 - How to connect frontend forms to backend routes
 - How to organize basic Flask applications
 
----
+----------------------------------------------------STRTING-PHASE---------------------------------------------------------------------------------------------------------
 
 PHASE 2 — MODULAR FLASK ARCHITECTURE
 
