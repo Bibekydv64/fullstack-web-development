@@ -1,48 +1,69 @@
 # DATA ANALYTICS INTEGRATED FULL-STACK DEVELOPMENT
 
-## Complete 40-Week Roadmap — Flask → Freelancing → Django → Data Analytics → Quant Trading → AI Agents
+## Revised 40-Week Roadmap — Flask → Freelancing → Advanced Flask → Data Analytics → Quant Trading → AI Agents
 
-**Final Goal:** Become a professional Full-Stack Data Analytics & Dashboard Developer capable of building business applications, delivering client projects, analyzing complex datasets, developing trading performance systems and eventually building AI-powered analytical agents for Octopus.
+**Final Goal:** Become a professional Full-Stack Data Analytics and Dashboard Developer capable of building business applications, admin dashboards, analytical platforms, trading performance systems and eventually AI-powered analytical agents for OCTOPUS.
 
-# 2. COMPLETE TIME ALLOCATION
+**Primary Technology Stack**
 
-**Total foundation and portfolio target: approximately 40 weeks.**
+- Backend: Python + Flask
+- Database: MySQL + SQL
+- Frontend: HTML + CSS + Vanilla JavaScript
+- Backend extensions: Flask-Login, Flask-WTF, Flask-Admin, Flask-Limiter, Flask-Caching and others
+- Data analytics: NumPy, Pandas, Statistics, SciPy
+- Visualization: Plotly + Chart.js
+- AI: LangChain + LangGraph
 
-Study target: 2–3 hours daily, 5–6 days per week.
-
-| Phase | Duration |
-|---|---:|
-| Phase 0 — Frontend and Flask preparation | 2 weeks |
-| Phase 1 — Flask development foundation | 4 weeks |
-| Phase 2 — Multiple Flask projects | 6 weeks |
-| Phase 3 — Freelancing and client acquisition | 2 weeks initial setup; ongoing |
-| Phase 4 — Django development | 4 weeks |
-| Phase 5 — NumPy | 2 weeks |
-| Phase 6 — Pandas | 4 weeks |
-| Phase 7 — Statistics | 2 weeks |
-| Phase 8 — SciPy | 2 weeks |
-| Phase 9 — Plotly | 2 weeks |
-| Phase 10 — Chart.js | 2 weeks |
-| Phase 11 — Professional Business Intelligence | 3 weeks |
-| Phase 12 — Trading Performance Analytics | 3 weeks |
-| Phase 13 — AI Agents and Octopus | 2 weeks initial foundation; ongoing |
-
-This is a target schedule, not a deadline. If you cannot independently complete a phase project, extend that phase.
+**Study target:** 2–3 hours daily, 5–6 days per week.
 
 ---
 
 # PART A — FULL-STACK DEVELOPMENT AND FREELANCING
 
-# PHASE 0 — FRONTEND AND FLASK PREPARATION
+## Phase 0 — Frontend and Flask Preparation
 
+**Duration: Weeks 1–2**
 
+### HTML
+- Semantic HTML.
+- Forms and inputs.
+- Tables.
+- Navigation.
+- Template structure.
 
+### CSS
+- Selectors and specificity.
+- Flexbox.
+- Grid.
+- Responsive design.
+- Modular CSS.
+- Template inheritance styling.
 
-# PHASE 1 — FLASK DEVELOPMENT FOUNDATION
+### JavaScript
+- Variables and data types.
+- Functions.
+- Conditions and loops.
+- Arrays and objects.
+- DOM selection.
+- Events.
+- Form validation.
+
+### Flask Preparation
+- Python functions.
+- Modules and packages.
+- Virtual environments.
+- MySQL fundamentals.
+- Git and GitHub.
+
+**Mini Project:** Responsive business landing page with a catalogue and basic JavaScript interactions.
+
+## Phase 1 — Flask Development Foundation
+
 **Duration: Weeks 3–6**
-## Week 3 — Flask Fundamentals
 
-### Topics
+### Week 3 — Flask Fundamentals
+
+Topics:
 1. Flask installation.
 2. Project structure.
 3. Routes.
@@ -56,19 +77,18 @@ This is a target schedule, not a deadline. If you cannot independently complete 
 11. Flash messages.
 12. Error handling.
 
-### Exercises
-1. Create multiple routes.
-2. Pass variables to templates.
-3. Build a navigation system.
-4. Handle GET requests.
-5. Handle POST requests.
-6. Process form data.
-7. Validate required fields.
-8. Display success and error messages.
+Exercises:
+- Create multiple routes.
+- Pass variables to templates.
+- Build navigation.
+- Handle GET and POST.
+- Process form data.
+- Validate required fields.
+- Display success and error messages.
 
-## Week 4 — Database and SQL
+### Week 4 — Database and SQL
 
-### Topics
+Topics:
 1. SQL fundamentals.
 2. SQLite.
 3. MySQL.
@@ -78,61 +98,59 @@ This is a target schedule, not a deadline. If you cannot independently complete 
 7. One-to-one relationships.
 8. One-to-many relationships.
 9. Many-to-many relationships.
-10. SQLAlchemy.
-11. Database migrations.
-12. Transactions.
+10. MySQL Connector.
+11. Database transactions.
+12. Connection management.
 
-### Exercises
-1. Create student tables.
-2. Insert records.
-3. Update records.
-4. Delete records.
-5. Search records.
-6. Create relationships.
-7. Retrieve related records.
-8. Build CRUD operations with SQLAlchemy.
+Exercises:
+- Create student tables.
+- Insert records.
+- Update records.
+- Delete records.
+- Search records.
+- Create relationships.
+- Retrieve related records.
+- Build CRUD operations.
 
-## Week 5 — Authentication and Application Security
+### Week 5 — JavaScript and Flask Integration
 
-### Topics
-1. Login and logout.
-2. Password hashing.
-3. Session management.
-4. Flask-WTF.
-5. Form validation.
-6. CSRF protection.
-7. Role-based access.
-8. Admin and employee permissions.
-9. Secure configuration.
-10. Environment variables.
+Topics:
+1. DOM manipulation.
+2. Events.
+3. Form validation.
+4. Arrays and objects.
+5. Array methods.
+6. Dynamic HTML.
+7. Search and filtering.
+8. Modal interactions.
+9. JavaScript error handling.
+10. Flask template integration.
 
-### Exercises
-1. Build registration.
-2. Build login.
-3. Implement logout.
-4. Hash passwords.
-5. Protect dashboard routes.
-6. Restrict admin pages.
-7. Validate user inputs.
-8. Test unauthorized access.
+Exercises:
+- Create a dynamic form.
+- Add and remove table rows.
+- Build a search interface.
+- Create a confirmation modal.
+- Validate form fields.
+- Update dashboard cards.
 
-## Week 6 — Professional Flask Architecture
+### Week 6 — Professional Flask Architecture
 
-### Topics
+Topics:
 1. Application factory.
 2. Blueprints.
 3. Configuration management.
-4. Models.
-5. Routes.
-6. Services.
+4. Routes.
+5. Services.
+6. Repositories.
 7. Database separation.
 8. REST API fundamentals.
 9. JSON responses.
-10. Testing.
+10. Pytest introduction.
 11. Logging.
 12. Deployment fundamentals.
 
-### Mini Project 1 — Flask Authentication & Management System
+### Project 1 — Flask Authentication and Management System
 
 Features:
 - Landing page.
@@ -146,24 +164,21 @@ Features:
 - Form validation.
 - Search.
 - Flash messages.
+- Basic JavaScript interactions.
 
-### Completion Goal
+**Completion Goal:** Independently build a structured Flask CRUD application.
 
-Independently build a secure, structured Flask CRUD application.
-
----
-
-# PHASE 2 — MULTIPLE FLASK PROJECTS
+## Phase 2 — Multiple Flask Projects
 
 **Duration: Weeks 7–12**
 
-The purpose is to develop practical experience by building different applications for different business problems.
+The purpose is to develop practical experience solving different business problems.
 
-## Weeks 7–8 — Project 2: Student Management System
+### Weeks 7–8 — Project 2: Student Management System
 
 **Target:** Schools and educational institutions.
 
-### Features
+Features:
 - Landing page.
 - Authentication.
 - Admin dashboard.
@@ -178,7 +193,7 @@ The purpose is to develop practical experience by building different application
 - Search and pagination.
 - PDF reports.
 
-### Advanced Features
+Advanced features:
 - Admin and teacher roles.
 - Attendance summaries.
 - Student performance reports.
@@ -186,20 +201,27 @@ The purpose is to develop practical experience by building different application
 - Audit logs.
 - Secure access controls.
 
-### Skills Developed
+JavaScript:
+- Dynamic search.
+- Form validation.
+- Attendance interactions.
+- Confirmation dialogs.
+- Table filtering.
+
+Skills:
 - Flask.
-- SQLAlchemy.
-- SQL relationships.
+- MySQL.
+- Database relationships.
 - Authentication.
 - CRUD.
-- Forms.
+- JavaScript.
 - Application architecture.
 
-## Weeks 9–10 — Project 3: Inventory Management System
+### Weeks 9–10 — Project 3: Inventory Management System
 
 **Target:** Retail shops and wholesalers.
 
-### Features
+Features:
 - Product management.
 - Category management.
 - Supplier management.
@@ -211,25 +233,32 @@ The purpose is to develop practical experience by building different application
 - Search and filtering.
 - Monthly reports.
 
-### Advanced Features
+Advanced features:
 - Stock movement history.
 - Product profitability.
 - Inventory valuation.
 - Role-based access.
 - CSV export.
 
-### Skills Developed
+JavaScript:
+- Dynamic product search.
+- Stock filters.
+- Interactive forms.
+- Quantity calculations.
+- Confirmation dialogs.
+
+Skills:
 - Database relationships.
 - Business logic.
 - Transaction handling.
 - Reporting.
 - Form validation.
 
-## Weeks 11–12 — Project 4: Business Operations Dashboard
+### Weeks 11–12 — Project 4: Business Operations Dashboard
 
 **Target:** Small and medium-sized businesses.
 
-### Features
+Features:
 - Admin dashboard.
 - Employee dashboard.
 - Sales records.
@@ -239,45 +268,41 @@ The purpose is to develop practical experience by building different application
 - Product performance.
 - Monthly summaries.
 - Interactive tables.
-- Chart.js fundamentals.
+- Chart.js.
 - Fetch API.
 - JSON endpoints.
 
-### Skills Developed
+Skills:
 - Flask APIs.
 - JavaScript integration.
 - Dynamic dashboards.
 - Data retrieval.
 - Business reporting.
 
-### Completion Goal
+**Completion Goal:** Complete at least three substantial Flask projects and explain their architecture, database design, security and business logic.
 
-Complete at least three substantial Flask projects and be able to explain their architecture, database design, security and business logic.
+Do not build three identical CRUD applications. Each project must solve a different business problem.
 
-**Do not build three identical CRUD applications. Each project must solve a different business problem.**
+## Phase 3 — Freelancing and Client Acquisition
 
----
+**Initial Duration: Weeks 13–14; then ongoing**
 
-# PHASE 3 — FREELANCING AND CLIENT ACQUISITION
+Do not wait until learning every advanced technology to approach clients.
 
-**Initial Duration: 2 weeks of preparation, then ongoing**
+### Week 13 — Portfolio Preparation
 
-Do not wait until you learn Django, NumPy or AI to start approaching clients.
-
-## Week 13 — Portfolio Preparation
-
-### Tasks
+Tasks:
 1. Create a professional GitHub profile.
-2. Upload your completed projects.
-3. Write clear README files.
+2. Upload completed projects.
+3. Write README files.
 4. Add screenshots.
 5. Explain the business problem solved.
 6. Document technologies used.
 7. Deploy portfolio projects.
-8. Build a professional portfolio website.
+8. Build a portfolio website.
 9. Prepare project demonstrations.
 
-### Portfolio Sections
+Portfolio sections:
 - About.
 - Skills.
 - Projects.
@@ -285,11 +310,11 @@ Do not wait until you learn Django, NumPy or AI to start approaching clients.
 - GitHub.
 - Contact.
 
-## Week 14 — Client Acquisition
+### Week 14 — Client Acquisition
 
-### Tasks
+Tasks:
 1. Identify small businesses.
-2. Research their management problems.
+2. Research management problems.
 3. Prepare service descriptions.
 4. Create project demonstrations.
 5. Contact potential clients.
@@ -299,7 +324,7 @@ Do not wait until you learn Django, NumPy or AI to start approaching clients.
 9. Learn project estimation.
 10. Prepare maintenance packages.
 
-### Initial Freelance Services
+Initial freelance services:
 - Student management systems.
 - Inventory management systems.
 - Business management dashboards.
@@ -307,7 +332,7 @@ Do not wait until you learn Django, NumPy or AI to start approaching clients.
 - Custom Flask websites.
 - Database-driven reporting applications.
 
-### Essential Business Skills
+Essential business skills:
 - Requirement analysis.
 - Scope definition.
 - Pricing.
@@ -318,96 +343,89 @@ Do not wait until you learn Django, NumPy or AI to start approaching clients.
 - Maintenance.
 - Client communication.
 
-### Completion Goal
-You have already learned Flask and built multiple applications. Now learn Django as a second backend framework.
----------------------------------------------------------------------DJANJO FRAMEWORKS---------------------------------------------------------------------------------------------------------
-## Week 15 — Django Fundamentals
+**Completion Goal:** Start approaching clients with your Flask portfolio. Freelancing continues alongside the remaining learning phases.
 
-### Topics
-1. Django installation.
-2. Project creation.
-3. Django app structure.
-4. URL routing.
-5. Views.
-6. Templates.
-7. Static files.
-8. Request and response.
-9. Template inheritance.
-10. Django development server.
+---
 
-### Exercises
-1. Create a Django project.
-2. Create multiple apps.
-3. Configure URLs.
-4. Build templates.
-5. Create a reusable base template.
-6. Display database records.
+# PART B — ADVANCED FLASK ENGINEERING
 
-## Week 16 — Django ORM and Database
+## Phase 4 — Advanced Flask + External Libraries + JavaScript
 
-### Topics
-1. Django models.
-2. Fields.
-3. Model relationships.
-4. Migrations.
-5. QuerySets.
-6. Filtering.
-7. Aggregation.
-8. Annotations.
-9. Django Admin.
-10. SQLite and MySQL configuration.
+**Duration: Weeks 15–18**
 
-### Exercises
-1. Create product models.
-2. Create customer models.
-3. Create foreign-key relationships.
-4. Perform CRUD operations.
-5. Filter records.
-6. Aggregate database values.
-7. Configure Django Admin.
+This phase replaces Django completely.
 
-## Week 17 — Authentication and Business Applications
+The goal is to understand how professional Flask applications use external libraries while maintaining clean architecture.
 
-### Topics
-1. Django authentication.
-2. Registration.
-3. Login and logout.
-4. Password handling.
-5. Groups.
-6. Permissions.
-7. Django Forms.
-8. ModelForms.
-9. Form validation.
-10. File uploads.
-11. CSRF protection.
-12. Security settings.
+### Week 15 — Authentication and Security
 
-### Exercises
-1. Build login and logout.
-2. Create admin and employee roles.
-3. Restrict dashboard pages.
-4. Build ModelForms.
-5. Validate user inputs.
-6. Handle uploaded documents.
-7. Test permissions.
+Topics:
+1. Flask-Login.
+2. Flask-WTF.
+3. Password hashing with Werkzeug.
+4. Session management.
+5. CSRF protection.
+6. User registration.
+7. Login and logout.
+8. Role-based access control.
+9. Admin and employee permissions.
+10. Environment variables.
+11. Secure configuration.
+12. Authentication testing.
 
-## Week 18 — Django APIs and Professional Structure
+External libraries:
 
-### Topics
-1. Django service-layer design.
-2. JSON responses.
-3. REST API fundamentals.
-4. Django REST Framework introduction.
-5. Serializers.
-6. API views.
-7. Authentication for APIs.
+- Flask-Login — user sessions and login management.
+- Flask-WTF — form handling and CSRF protection.
+- Werkzeug — password hashing utilities.
+- Flask-Limiter — rate limiting.
+
+Exercises:
+1. Build registration.
+2. Build login.
+3. Implement logout.
+4. Hash passwords.
+5. Protect dashboard routes.
+6. Restrict admin pages.
+7. Validate user inputs.
+8. Test unauthorized access.
+
+**Mini Project:** Secure Authentication and Role Management System.
+
+### Week 16 — Professional Admin Dashboard Engineering
+
+Topics:
+1. Admin dashboard architecture.
+2. Admin and employee layouts.
+3. User management.
+4. Role management.
+5. Permissions.
+6. CRUD architecture.
+7. Search and filtering.
 8. Pagination.
-9. Filtering.
-10. Testing.
-11. Deployment.
-12. Production configuration.
+9. Dashboard KPI calculations.
+10. Admin activity logs.
+11. Reusable dashboard components.
+12. Modular CSS.
 
-### Mini Project 5 — Django Business Management System
+External libraries:
+
+- Flask-Admin — ready-made administrative CRUD interfaces.
+- Flask-Login — authenticated access.
+- Flask-WTF — secure forms.
+- Flask-Security-Too — advanced authentication and permission capabilities, studied as an optional alternative or extension to your basic authentication setup.
+
+Exercises:
+1. Build an admin sidebar.
+2. Build an employee sidebar.
+3. Create reusable dashboard cards.
+4. Create user management pages.
+5. Implement role restrictions.
+6. Create searchable tables.
+7. Implement pagination.
+8. Display database statistics.
+
+**Mini Project 5 — Flask Business Management System**
 
 Features:
 - Landing page.
@@ -419,34 +437,108 @@ Features:
 - Database relationships.
 - Search and filtering.
 - Role-based permissions.
-- Django Admin.
-- REST API.
+- Admin activity logs.
 - Reports.
+- Responsive dashboard.
 
-### Completion Goal
+Important: Use your own MySQL Connector repositories for this main project. Explore Flask-Admin separately because its standard SQLAlchemy model integration uses SQLAlchemy.
 
-Understand the differences between Flask and Django and independently build a structured Django business application.
+### Week 17 — JavaScript + Flask REST APIs
 
-### Flask vs Django — Professional Framework Strategy
+Topics:
+1. REST API fundamentals.
+2. JSON responses.
+3. GET, POST, PUT and DELETE.
+4. Fetch API.
+5. Async/Await.
+6. DOM updates.
+7. API error handling.
+8. Dynamic CRUD.
+9. Chart.js.
+10. Date filtering.
+11. Search and sorting.
+12. Loading and empty states.
 
-| Flask | Django |
-|---|---|
-| Lightweight and flexible | Structured and batteries-included |
-| Explicit architecture choices | Built-in application conventions |
-| SQLAlchemy commonly used | Django ORM |
-| Extensions for admin/auth | Built-in admin/auth |
-| Good for lightweight services and custom applications | Good for structured business applications |
+Exercises:
+1. Fetch employee records.
+2. Display records dynamically.
+3. Add records without a full page reload.
+4. Update records using API endpoints.
+5. Delete records with confirmation.
+6. Build dynamic search.
+7. Filter dashboard records.
+8. Create interactive sales charts.
+9. Handle API errors.
+10. Handle empty datasets.
 
-Do not assume Django is automatically more secure or scalable. Both frameworks require good architecture, testing, deployment and security practices.
+**Mini Project:** Dynamic Business Operations Dashboard.
 
------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+### Week 18 — Production Flask Engineering
+
+Topics:
+1. Flask application configuration.
+2. Flask-Migrate.
+3. Database migration concepts.
+4. Flask-Caching.
+5. Flask-Limiter.
+6. Logging.
+7. Pytest.
+8. Integration testing.
+9. Error handling.
+10. Environment configuration.
+11. Production deployment.
+12. Database backup fundamentals.
+
+External libraries:
+
+- Flask-Migrate — database migrations when using SQLAlchemy.
+- Flask-Caching — caching.
+- Flask-Limiter — request rate limiting.
+- pytest — automated testing.
+- Flask-Talisman — HTTP security headers.
+- Flask-Mail — email notifications.
+
+Exercises:
+1. Write unit tests.
+2. Test authentication.
+3. Test CRUD operations.
+4. Test permission restrictions.
+5. Configure logging.
+6. Configure rate limits.
+7. Implement caching where appropriate.
+8. Prepare production configuration.
+9. Deploy a Flask application.
+
+**Mini Project:** Production-Oriented Inventory Management System.
+
+### Phase 4 Completion Goal
+
+Independently build a structured Flask application with:
+- Authentication.
+- Authorization.
+- Admin dashboard.
+- Employee dashboard.
+- MySQL CRUD.
+- REST APIs.
+- JavaScript interactions.
+- Interactive charts.
+- Validation.
+- Testing.
+- Deployment.
+
+**Important:** External libraries provide capabilities. They do not replace your understanding of application architecture.
+
+---
 
 # PART C — DATA ANALYTICS AND BUSINESS INTELLIGENCE
 
-# PHASE 5 — NUMPY
+## Phase 5 — NumPy
 
-## Week 19 — NumPy Fundamentals
-### Topics
+**Duration: Weeks 19–20**
+
+### Week 19 — NumPy Fundamentals
+
+Topics:
 1. Array creation.
 2. Array properties.
 3. Indexing.
@@ -460,7 +552,7 @@ Do not assume Django is automatically more secure or scalable. Both frameworks r
 11. Random number generation.
 12. Missing numerical values.
 
-### Exercises
+Exercises:
 1. Calculate total revenue.
 2. Calculate average transactions.
 3. Find maximum and minimum.
@@ -472,14 +564,14 @@ Do not assume Django is automatically more secure or scalable. Both frameworks r
 9. Calculate row and column totals.
 10. Identify unusual numerical values.
 
-## Week 20 — NumPy Application
+### Week 20 — NumPy Application
 
-### Mini Project 6 — Financial & Sales Calculation Website
+**Mini Project 6 — Financial and Sales Calculation Website**
 
 Features:
 - HTML sales entry form.
-- Flask or Django backend.
-- SQL database.
+- Flask backend.
+- MySQL database.
 - NumPy calculations.
 - Total revenue.
 - Average transaction.
@@ -487,7 +579,7 @@ Features:
 - Monthly comparison.
 - Dynamic KPI cards.
 
-### Advanced Exercises
+Advanced exercises:
 1. Calculate daily revenue.
 2. Calculate percentage change.
 3. Simulate 100 transactions.
@@ -495,15 +587,15 @@ Features:
 5. Calculate numerical thresholds.
 6. Handle missing numerical values.
 
-### Completion Goal
+**Completion Goal:** Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perform calculations and display the results on a website.
 
-Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perform calculations and display the results on a website.
+## Phase 6 — Pandas
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Duration: Weeks 21–24**
 
-# PHASE 6 — PANDAS
-## Week 21 — Pandas Fundamentals
-### Topics
+### Week 21 — Pandas Fundamentals
+
+Topics:
 1. Series.
 2. DataFrames.
 3. Reading CSV.
@@ -514,19 +606,19 @@ Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perf
 8. Sorting.
 9. Data types.
 
-### Exercises
-1. Load a sales CSV.
-2. Inspect columns.
-3. Find missing values.
-4. Select specific columns.
-5. Filter transactions.
-6. Sort revenue.
-7. Calculate basic summaries.
-8. Export filtered records.
+Exercises:
+- Load sales CSV.
+- Inspect columns.
+- Find missing values.
+- Select specific columns.
+- Filter transactions.
+- Sort revenue.
+- Calculate summaries.
+- Export filtered records.
 
-## Week 22 — Data Cleaning
+### Week 22 — Data Cleaning
 
-### Topics
+Topics:
 1. Missing values.
 2. Duplicate records.
 3. Incorrect data types.
@@ -536,18 +628,18 @@ Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perf
 7. Apply functions.
 8. Handle invalid records.
 
-### Exercises
-1. Remove duplicates.
-2. Handle missing customer IDs.
-3. Correct date formats.
-4. Standardize product categories.
-5. Identify invalid prices.
-6. Create cleaned datasets.
-7. Compare original and cleaned datasets.
+Exercises:
+- Remove duplicates.
+- Handle missing customer IDs.
+- Correct date formats.
+- Standardize product categories.
+- Identify invalid prices.
+- Create cleaned datasets.
+- Compare original and cleaned datasets.
 
-## Week 23 — Data Analysis
+### Week 23 — Data Analysis
 
-### Topics
+Topics:
 1. GroupBy.
 2. Aggregation.
 3. Merge.
@@ -559,20 +651,20 @@ Retrieve SQL records, convert appropriate numerical data into NumPy arrays, perf
 9. Descriptive analysis.
 10. Data quality checks.
 
-### Exercises
-1. Calculate revenue by product.
-2. Calculate revenue by region.
-3. Calculate monthly revenue.
-4. Find top 10 products.
-5. Find top customers.
-6. Calculate average order value.
-7. Compare monthly sales.
-8. Merge customer and transaction datasets.
-9. Identify inactive customers.
+Exercises:
+- Calculate revenue by product.
+- Calculate revenue by region.
+- Calculate monthly revenue.
+- Find top 10 products.
+- Find top customers.
+- Calculate average order value.
+- Compare monthly sales.
+- Merge customer and transaction datasets.
+- Identify inactive customers.
 
-## Week 24 — Full-Stack Integration
+### Week 24 — Full-Stack Integration
 
-### Mini Project 7 — CSV Data Cleaning & Analytics Studio
+**Mini Project 7 — CSV Data Cleaning and Analytics Studio**
 
 Features:
 - CSV upload.
@@ -588,7 +680,7 @@ Features:
 - Regional filtering.
 - Cleaned CSV export.
 
-### Advanced Exercises
+Advanced exercises:
 1. Upload multiple datasets.
 2. Compare original and cleaned records.
 3. Generate data quality summaries.
@@ -596,19 +688,15 @@ Features:
 5. Create downloadable reports.
 6. Handle invalid file uploads.
 
-### Completion Goal
+**Completion Goal:** Convert messy business datasets into clean, meaningful analytical reports through a Flask application.
 
-Convert messy business datasets into clean, meaningful analytical reports through a full-stack application.
-
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-# PHASE 7 — STATISTICS
+## Phase 7 — Statistics
 
 **Duration: Weeks 25–26**
 
-## Week 25 — Descriptive Statistics & Probability
+### Week 25 — Descriptive Statistics and Probability
 
-### Topics
+Topics:
 1. Mean.
 2. Median.
 3. Mode.
@@ -622,19 +710,19 @@ Convert messy business datasets into clean, meaningful analytical reports throug
 11. Correlation.
 12. Outliers.
 
-### Exercises
-1. Analyse student marks.
-2. Calculate average and median.
-3. Calculate standard deviation.
-4. Compare student performance.
-5. Identify unusual marks.
-6. Calculate percentiles.
-7. Compare two classes.
-8. Analyse relationships between study time and marks.
+Exercises:
+- Analyse student marks.
+- Calculate average and median.
+- Calculate standard deviation.
+- Compare student performance.
+- Identify unusual marks.
+- Calculate percentiles.
+- Compare two classes.
+- Analyse relationships between study time and marks.
 
-## Week 26 — Statistical Interpretation
+### Week 26 — Statistical Interpretation
 
-### Topics
+Topics:
 1. Hypothesis testing fundamentals.
 2. Null and alternative hypotheses.
 3. Sampling distributions.
@@ -644,7 +732,7 @@ Convert messy business datasets into clean, meaningful analytical reports throug
 7. Practical versus statistical significance.
 8. Statistical assumptions.
 
-### Mini Project 8 — Student Performance Intelligence Website
+**Mini Project 8 — Student Performance Intelligence Website**
 
 Features:
 - Student registration.
@@ -659,27 +747,23 @@ Features:
 - Class comparison.
 - Performance reports.
 
-### Advanced Exercises
-1. Compare two classes.
-2. Analyse subject performance.
-3. Identify inconsistent performance.
-4. Examine attendance and grades.
-5. Create statistical summaries.
-6. Explain findings in understandable language.
+Advanced exercises:
+- Compare two classes.
+- Analyse subject performance.
+- Identify inconsistent performance.
+- Examine attendance and grades.
+- Create statistical summaries.
+- Explain findings in understandable language.
 
-### Completion Goal
+**Completion Goal:** Understand statistical information and explain what it means instead of simply displaying numbers.
 
-Understand statistical information and explain what it means instead of simply displaying numbers.
-
----
-
-# PHASE 8 — SCIPY
+## Phase 8 — SciPy
 
 **Duration: Weeks 27–28**
 
-## Week 27 — Statistical and Scientific Computing
+### Week 27 — Statistical and Scientific Computing
 
-### Topics
+Topics:
 1. scipy.stats.
 2. Probability distributions.
 3. T-tests.
@@ -690,26 +774,26 @@ Understand statistical information and explain what it means instead of simply d
 8. Confidence intervals.
 9. Statistical assumptions.
 
-### Exercises
-1. Compare two student groups.
-2. Test differences in class performance.
-3. Examine categorical relationships.
-4. Calculate statistical significance.
-5. Evaluate confidence intervals.
-6. Compare different datasets.
+Exercises:
+- Compare two student groups.
+- Test differences in class performance.
+- Examine categorical relationships.
+- Calculate statistical significance.
+- Evaluate confidence intervals.
+- Compare datasets.
 
-## Week 28 — Optimization & Integration
+### Week 28 — Optimization and Integration
 
-### Topics
+Topics:
 1. scipy.optimize.
 2. minimize().
 3. Numerical optimization.
 4. scipy.interpolate.
 5. Interpolation methods.
 6. Basic scipy.signal.
-7. Integration with Flask or Django.
+7. Integration with Flask.
 
-### Mini Project 9 — Product Pricing Optimization System
+**Mini Project 9 — Product Pricing Optimization System**
 
 Features:
 - Product management.
@@ -722,28 +806,24 @@ Features:
 - Comparison of pricing scenarios.
 - Interactive analytical report.
 
-### Advanced Exercises
-1. Optimize a simple profit function.
-2. Compare different price scenarios.
-3. Estimate intermediate values.
-4. Test differences between product groups.
-5. Examine optimization constraints.
+Advanced exercises:
+- Optimize a simple profit function.
+- Compare different price scenarios.
+- Estimate intermediate values.
+- Test differences between product groups.
+- Examine optimization constraints.
 
-### Completion Goal
+**Completion Goal:** Build a mathematical decision-support application.
 
-Build a mathematical decision-support application.
+Important: Optimization results depend on assumptions and data quality. Interpolation does not automatically predict future demand.
 
-Important: Optimization results depend on assumptions and data quality. Interpolation estimates intermediate values; it does not automatically predict future demand.
-
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-# PHASE 9 — PLOTLY
+## Phase 9 — Plotly
 
 **Duration: Weeks 29–30**
 
-## Week 29 — Plotly Fundamentals
+### Week 29 — Plotly Fundamentals
 
-### Topics
+Topics:
 1. Figure fundamentals.
 2. Line charts.
 3. Bar charts.
@@ -753,27 +833,27 @@ Important: Optimization results depend on assumptions and data quality. Interpol
 7. Heatmaps.
 8. Subplots.
 
-### Exercises
-1. Visualize student performance.
-2. Create grade distribution charts.
-3. Compare subject performance.
-4. Build attendance charts.
-5. Create correlation heatmaps.
-6. Visualize score distributions.
+Exercises:
+- Visualize student performance.
+- Create grade distribution charts.
+- Compare subject performance.
+- Build attendance charts.
+- Create correlation heatmaps.
+- Visualize score distributions.
 
-## Week 30 — Interactive Visualization
+### Week 30 — Interactive Visualization
 
-### Topics
+Topics:
 1. Interactive hover.
 2. Dropdown menus.
 3. Interactive filters.
 4. Subplots.
 5. Chart customization.
 6. Plotly JSON.
-7. Flask/Django integration.
+7. Flask integration.
 8. Exporting charts.
 
-### Mini Project 10 — Interactive Student Research & Reporting Website
+**Mini Project 10 — Interactive Student Research and Reporting Website**
 
 Features:
 - Upload student datasets.
@@ -786,23 +866,22 @@ Features:
 - Downloadable charts.
 - Analytical explanations.
 
-### Advanced Exercises
-1. Compare classes interactively.
-2. Filter by subject.
-3. Compare different semesters.
-4. Create multi-chart reports.
-5. Generate downloadable reports.
+Advanced exercises:
+- Compare classes interactively.
+- Filter by subject.
+- Compare different semesters.
+- Create multi-chart reports.
+- Generate downloadable reports.
 
-### Completion Goal
+**Completion Goal:** Build interactive data visualization applications using Python and Plotly.
 
-Build interactive data visualization applications using Python and Plotly.
+## Phase 10 — Chart.js
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**Duration: Weeks 31–32**
 
-# PHASE 10 — CHART.JS
-## Week 31 — Chart.js Fundamentals
+### Week 31 — Chart.js Fundamentals
 
-### Topics
+Topics:
 1. Canvas.
 2. Chart initialization.
 3. Line charts.
@@ -815,19 +894,19 @@ Build interactive data visualization applications using Python and Plotly.
 10. Legends.
 11. Responsive charts.
 
-### Exercises
-1. Create a static line chart.
-2. Create a bar chart.
-3. Compare multiple datasets.
-4. Configure tooltips.
-5. Add chart legends.
-6. Create responsive charts.
+Exercises:
+- Create a static line chart.
+- Create a bar chart.
+- Compare multiple datasets.
+- Configure tooltips.
+- Add chart legends.
+- Create responsive charts.
 
-## Week 32 — Dynamic Chart Integration
+### Week 32 — Dynamic Chart Integration
 
-### Topics
+Topics:
 1. Fetch API.
-2. Flask/Django JSON endpoints.
+2. Flask JSON endpoints.
 3. Dynamic datasets.
 4. Chart updates.
 5. Date filters.
@@ -836,7 +915,7 @@ Build interactive data visualization applications using Python and Plotly.
 8. API error handling.
 9. Empty dataset handling.
 
-### Mini Project 11 — Live Business Operations Dashboard
+**Mini Project 11 — Live Business Operations Dashboard**
 
 Features:
 - Operations overview.
@@ -849,33 +928,33 @@ Features:
 - API integration.
 - Responsive dashboard.
 
-### Advanced Exercises
-1. Load charts from backend APIs.
-2. Update charts without reloading.
-3. Compare different periods.
-4. Handle API failures.
-5. Display multiple independent datasets.
+Advanced exercises:
+- Load charts from backend APIs.
+- Update charts without reloading.
+- Compare different periods.
+- Handle API failures.
+- Display multiple independent datasets.
 
-### Completion Goal
-
-Connect Python analytical results to a JavaScript-based professional dashboard.
+**Completion Goal:** Connect Python analytical results to a JavaScript-based professional dashboard.
 
 **Visualization strategy:**
 - Plotly: Python-based analytical visualization and reporting.
 - Chart.js: Browser-side interactive dashboards.
 - You do not need both libraries in every project.
 
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 # PART D — PROFESSIONAL ANALYTICS APPLICATIONS
 
-# PHASE 11 — PROFESSIONAL BUSINESS INTELLIGENCE
+## Phase 11 — Professional Business Intelligence
 
-## Week 33 — Project 12: Inventory & Sales Intelligence System
+**Duration: Weeks 33–35**
 
-**Target:** Retail shops and wholesalers.
+### Week 33 — Project 12: Inventory and Sales Intelligence System
 
-### Features
+Target: Retail shops and wholesalers.
+
+Features:
 - Authentication.
 - Admin and employee roles.
 - Product CRUD.
@@ -887,16 +966,16 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 - Product performance.
 - Monthly reports.
 
-### Analytics
+Analytics:
 - NumPy calculations.
 - Pandas aggregation.
 - Chart.js visualizations.
 
-## Week 34 — Project 13: Customer & Business Intelligence System
+### Week 34 — Project 13: Customer and Business Intelligence System
 
-**Target:** E-commerce and service companies.
+Target: E-commerce and service companies.
 
-### Features
+Features:
 - Customer management.
 - Purchase history.
 - Customer segmentation.
@@ -907,17 +986,17 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 - Customer lifetime value estimation.
 - Marketing performance.
 
-### Analytics
+Analytics:
 - Pandas.
 - Statistics.
 - Plotly.
 - Chart.js.
 
-## Week 35 — Project 14: Executive Business Intelligence Platform
+### Week 35 — Project 14: Executive Business Intelligence Platform
 
-**Target:** Business owners and management teams.
+Target: Business owners and management teams.
 
-### Features
+Features:
 - Multiple data sources.
 - Sales analytics.
 - Revenue and profit summaries.
@@ -929,7 +1008,7 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 - Role-based access.
 - Audit logs.
 
-### Analytics
+Analytics:
 - NumPy.
 - Pandas.
 - Statistics.
@@ -937,19 +1016,17 @@ Connect Python analytical results to a JavaScript-based professional dashboard.
 - Plotly.
 - Chart.js.
 
-### Completion Goal
+**Completion Goal:** Build three different analytical business applications demonstrating professional data processing, visualization and full-stack engineering.
 
-Build three different analytical business applications demonstrating professional data processing, visualization and full-stack engineering.
-
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 # PART E — QUANT TRADING ANALYTICS
 
-# PHASE 12 — TRADING PERFORMANCE ANALYTICS
+## Phase 12 — Trading Performance Analytics
 
 **Duration: Weeks 36–38**
 
-## Project 15 — Quant Trading Performance & Risk Analytics Dashboard
+### Project 15 — Quant Trading Performance and Risk Analytics Dashboard
 
 Purpose:
 
@@ -957,9 +1034,9 @@ Measure trading performance, evaluate strategies, understand risk and identify b
 
 This is an analytical trading journal, not an automated trading system.
 
-## Week 36 — Trading Database & Data Processing
+### Week 36 — Trading Database and Data Processing
 
-### Database Fields
+Database fields:
 - Trade ID.
 - Instrument.
 - Trade date.
@@ -984,7 +1061,7 @@ This is an analytical trading journal, not an automated trading system.
 - Screenshot reference.
 - Trade notes.
 
-### NumPy Exercises
+NumPy exercises:
 1. Calculate total P&L.
 2. Calculate average P&L.
 3. Calculate winning and losing trades.
@@ -994,7 +1071,7 @@ This is an analytical trading journal, not an automated trading system.
 7. Calculate consecutive wins and losses.
 8. Calculate daily and weekly results.
 
-### Pandas Exercises
+Pandas exercises:
 1. Clean trading journal records.
 2. Analyse instruments.
 3. Compare trading sessions.
@@ -1006,9 +1083,9 @@ This is an analytical trading journal, not an automated trading system.
 9. Analyse fresh versus tested zones.
 10. Compare planned and realized R-multiples.
 
-## Week 37 — Risk & Statistical Analysis
+### Week 37 — Risk and Statistical Analysis
 
-### Statistical Metrics
+Statistical metrics:
 - Win rate.
 - Average R-multiple.
 - Expectancy.
@@ -1019,7 +1096,7 @@ This is an analytical trading journal, not an automated trading system.
 - Confidence intervals.
 - Setup performance comparison.
 
-### Important Formulas
+Important formulas:
 
 Expectancy:
 
@@ -1037,16 +1114,16 @@ Maximum Drawdown = Largest Peak-to-Trough Decline in Equity
 
 Use consistent net-of-fees returns and correct position sizing.
 
-### SciPy Exercises
+SciPy exercises:
 1. Compare two trading setups.
 2. Compare trading sessions.
 3. Test differences between strategy outcomes.
 4. Examine correlation between setup characteristics and results.
 5. Evaluate uncertainty in win-rate estimates.
 
-## Week 38 — Trading Visualization & Final Website
+### Week 38 — Trading Visualization and Final Website
 
-### Plotly
+Plotly:
 - Equity curve.
 - Drawdown chart.
 - Win/loss distribution.
@@ -1056,7 +1133,7 @@ Use consistent net-of-fees returns and correct position sizing.
 - Setup performance comparison.
 - Trade duration distribution.
 
-### Chart.js
+Chart.js:
 - Total net P&L.
 - Win rate.
 - Profit factor.
@@ -1069,7 +1146,7 @@ Use consistent net-of-fees returns and correct position sizing.
 - Session filters.
 - Setup filters.
 
-### Behavioural Analysis
+Behavioural analysis:
 
 Track:
 - Overtrading.
@@ -1082,7 +1159,7 @@ Track:
 - Trades outside the trading plan.
 - Impulsive entries.
 
-### Final Dashboard Pages
+Final dashboard pages:
 1. Trading overview.
 2. Equity curve.
 3. Drawdown analysis.
@@ -1094,23 +1171,21 @@ Track:
 9. Performance reports.
 10. CSV export.
 
-### Completion Goal
-
-Measure trading discipline and strategy performance using recorded evidence rather than memory and emotions.
+**Completion Goal:** Measure trading discipline and strategy performance using recorded evidence rather than memory and emotions.
 
 Use adequate samples, out-of-sample validation and realistic transaction costs. Historical results do not guarantee future performance.
 
----=========================================================================================================================================================================
+---
 
 # PART F — AI AGENTS AND OCTOPUS
 
-# PHASE 13 — POWER AI AGENTS / OCTOPUS
+## Phase 13 — AI Agents and OCTOPUS
 
-**Initial Duration: Weeks 39–40 and continued development afterward**
+**Initial Duration: Weeks 39–40 and continued development afterward.**
 
-## Week 39 — AI Fundamentals
+### Week 39 — AI Fundamentals
 
-### Topics
+Topics:
 1. LLM fundamentals.
 2. Prompt engineering.
 3. Python tool calling.
@@ -1132,9 +1207,9 @@ Features:
 - Generate evidence-based summaries.
 - Reference the data used for conclusions.
 
-## Week 40 — Agent Orchestration
+### Week 40 — Agent Orchestration
 
-### Topics
+Topics:
 1. LangChain.
 2. LangGraph.
 3. Nodes and edges.
@@ -1157,7 +1232,7 @@ Features:
 - Explain uncertainty.
 - Use approved analytical functions.
 
-## Final OCTOPUS Architecture
+### Final OCTOPUS Architecture
 
 Agent 1 — Business Analyst
 
@@ -1171,9 +1246,7 @@ Agent 5 — Report Generator
 
 Orchestrator — LangGraph
 
-### Completion Goal
-
-Build an AI system that can use reliable analytical tools, coordinate specialist agents and produce explainable reports.
+**Completion Goal:** Build an AI system that can use reliable analytical tools, coordinate specialist agents and produce explainable reports.
 
 All agents should begin with controlled, read-only access. Consequential actions require human approval.
 
@@ -1191,23 +1264,26 @@ Recommended 2.5-hour session:
 | Project development | 35 minutes |
 | Code review and explanation | 10 minutes |
 
-### During Freelancing
-Use part of your project-development time for:
+During freelancing:
 - Portfolio improvements.
 - Client outreach.
 - Proposals.
 - Client requirements.
 - Project delivery.
 
-### During Django
-Replace Flask-specific integration exercises with Django implementation.
+During Flask:
+- Backend architecture.
+- JavaScript practice.
+- Database design.
+- External library integration.
 
-### During Analytics
-Use the same analytical functions independently first, then integrate them into Flask or Django.
+During analytics:
+- Use analytical functions independently first.
+- Integrate them into Flask applications afterward.
 
 ---
 
-# 4. PROFESSIONAL ENGINEERING ARCHITECTURE
+# 4. PROFESSIONAL FLASK ENGINEERING ARCHITECTURE
 
 A possible analytics application structure:
 
@@ -1215,9 +1291,12 @@ A possible analytics application structure:
 analytics_website/
 │
 ├── app/
+│   ├── __init__.py
+│   ├── extensions.py
 │   ├── routes/
-│   ├── models/
 │   ├── services/
+│   ├── repositories/
+│   ├── models/
 │   ├── analytics/
 │   │   ├── numpy_engine.py
 │   │   ├── pandas_engine.py
@@ -1226,9 +1305,23 @@ analytics_website/
 │   │   └── visualization.py
 │   │
 │   ├── templates/
+│   │   ├── base.html
+│   │   ├── admin/
+│   │   └── reports/
+│   │
 │   └── static/
 │       ├── css/
-│       └── js/
+│       │   ├── base.css
+│       │   ├── dashboard.css
+│       │   └── components.css
+│       │
+│       ├── js/
+│       │   ├── dashboard.js
+│       │   ├── api.js
+│       │   ├── filters.js
+│       │   └── charts.js
+│       │
+│       └── images/
 │
 ├── tests/
 ├── config.py
@@ -1236,9 +1329,8 @@ analytics_website/
 └── run.py
 ```
 
-This is an illustrative Flask-style structure. Django uses its own project and app conventions.
-
 ### Architecture Rules
+
 1. Keep routes separate from analytical calculations.
 2. Keep database operations separate from business logic.
 3. Validate uploaded datasets.
@@ -1258,12 +1350,10 @@ This is an illustrative Flask-style structure. Django uses its own project and a
 
 # 5. FINAL PROFESSIONAL SKILL TARGET
 
-By the end of this roadmap, aim to demonstrate:
-
 ### Full-Stack Development
 - HTML, CSS and JavaScript.
 - Flask application development.
-- Django application development.
+- Flask extensions.
 - SQL and database relationships.
 - Authentication and authorization.
 - REST API development.
@@ -1312,6 +1402,7 @@ For every major project, verify:
 - [ ] I implemented CRUD and validation.
 - [ ] I handled errors and edge cases.
 - [ ] I implemented access control where needed.
+- [ ] I integrated JavaScript where required.
 - [ ] I tested the important functions.
 - [ ] I can explain the analytical calculations.
 - [ ] I can explain why I selected each chart.
@@ -1327,13 +1418,13 @@ Do not move forward merely because you finished watching lessons.
 
 Your professional development sequence:
 
-**Full-Stack Developer → Flask Developer → Freelance Web Application Developer → Django Developer → Data Analytics Dashboard Developer → Business Intelligence Developer → Quant Trading Analytics Developer → AI Agent Engineer → OCTOPUS.**
+**Full-Stack Developer → Flask Developer → Freelance Web Application Developer → Advanced Flask and Dashboard Engineer → Data Analytics Developer → Business Intelligence Developer → Quant Trading Analytics Developer → AI Agent Engineer → OCTOPUS.**
 
-Your primary professional specialization:
+Primary professional specialization:
 
-**Data Analytics & Full-Stack Dashboard Development**
+**Data Analytics and Full-Stack Dashboard Development**
 
-Your later specialization:
+Later specialization:
 
 **Quantitative Analytics and AI Agent Engineering**
 
