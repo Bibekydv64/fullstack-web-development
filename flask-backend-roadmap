@@ -2,19 +2,6 @@
 
 **Beginner → Intermediate → Advanced → Production Engineer**
 
-**Objective:** Independently design, develop, test, deploy and maintain professional Flask applications for real business requirements and freelance clients.
-
-**Technology stack:**
-- Backend: Python + Flask
-- Frontend: HTML + CSS + Vanilla JavaScript
-- Templates: Jinja2
-- Storage: Python List of Dictionaries + JSON → MySQL
-- Database access: MySQL Connector
-- API: REST API
-- Testing: Pytest
-- Deployment: Git, GitHub, Docker, Linux, cloud deployment
-
----
 
 # PHASE 1 — FLASK FUNDAMENTALS AND JSON-BASED APPLICATIONS
 
