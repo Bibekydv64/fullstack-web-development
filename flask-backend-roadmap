@@ -37,31 +37,7 @@
 - Flash messages
 - HTTP status codes
 
-### Project 1: Personal Portfolio Website
-
-**Features**
-- Home page with introduction
-- About section
-- Skills section
-- Project showcase
-- Project detail links
-- Contact form
-- Responsive navigation
-- Mobile-friendly design
-- Social media links
-- Downloadable resume
-- Flask contact form handling
-
-**Backend practice**
-- Flask routes
-- Jinja template inheritance
-- Contact form validation
-- POST and GET
-- Flash messages
-
-**Deployment:** Deploy the first portfolio version.
-
-### Project 2: Business Landing Page
+### Project 1: Business Landing Page
 
 **Features**
 - Hero section
