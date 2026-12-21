@@ -856,5 +856,472 @@
 - Week 4: Four-month portfolio showcase.
 
 **Reality check:** Four months is a focused execution target, not a guarantee of professional mastery. Do not rush through security, database design, testing or payments.
+-----------------------------------------------------------------
 
-------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Git, GitHub, Docker & AWS Mastery Roadmap
+
+Target: Beginner → Intermediate → Advanced → Professional
+Learning approach: Concept → Implementation → Debugging → Projects → Assessment
+Daily commitment: 30–45 minutes
+Estimated duration: 4–6 weeks for Git/GitHub fundamentals and an initial DevOps learning cycle; deeper AWS and production competence requires additional practice.
+
+---
+
+Phase 1 — Git Fundamentals
+
+Goal: Understand version control and manage code changes locally.
+
+Topics
+
+- What is Version Control?
+- What is Git?
+- Why developers use Git
+- Git vs GitHub
+- Git architecture
+- Install and configure Git
+- Working directory
+- Staging area
+- Local repository
+- Git file lifecycle
+
+Commands
+
+- "git init"
+- "git status"
+- "git add"
+- "git commit"
+- "git log"
+- "git diff"
+- "git show"
+- "git config"
+- "git rm"
+- "git mv"
+
+Additional concepts
+
+- ".gitignore"
+- Commit messages
+- Tracked vs untracked files
+- Understanding Git history
+
+Mini Projects
+
+1. Track a personal portfolio.
+2. Track a Flask CRUD project.
+3. Maintain multiple versions of a project.
+
+Assessment
+
+- Explain the Git workflow.
+- Create a repository independently.
+- Commit changes.
+- Inspect previous versions.
+
+---
+
+Phase 2 — GitHub Fundamentals
+
+Goal: Host and manage repositories online.
+
+Topics
+
+- What is GitHub?
+- GitHub account and profile
+- Local vs remote repositories
+- Create repositories
+- Public vs private repositories
+- Connect local repository to GitHub
+- README.md
+- Repository structure
+- GitHub profile optimization
+
+Commands
+
+- "git remote"
+- "git remote add"
+- "git push"
+- "git pull"
+- "git fetch"
+- "git clone"
+- "git remote -v"
+
+Mini Projects
+
+1. Upload Flask portfolio.
+2. Upload Employee Management System.
+3. Create professional README files.
+4. Maintain a project repository.
+
+Assessment
+
+- Create a remote repository.
+- Connect local and remote repositories.
+- Push and pull changes independently.
+
+---
+
+Phase 3 — Branching and Merging
+
+Goal: Manage multiple development features safely.
+
+Topics
+
+- What is a branch?
+- Why branches are important
+- Main and feature branches
+- Branch switching
+- Branch merging
+- Merge conflicts
+- Conflict resolution
+- Branch deletion
+- Branch naming conventions
+
+Commands
+
+- "git branch"
+- "git switch"
+- "git checkout"
+- "git merge"
+- "git branch -d"
+- "git diff"
+- "git status"
+
+Mini Project
+
+Build an Employee Management System using separate branches:
+
+- main
+- feature/login
+- feature/employee
+- feature/dashboard
+- feature/search
+
+Merge all completed features into the main branch.
+
+Assessment
+
+- Create feature branches.
+- Merge branches.
+- Create and resolve merge conflicts.
+
+---
+
+Phase 4 — Professional GitHub Collaboration
+
+Goal: Understand how developers collaborate on real projects.
+
+Topics
+
+- GitHub collaboration workflow
+- Forking repositories
+- Upstream repositories
+- Pull requests
+- Code reviews
+- GitHub Issues
+- Issue tracking
+- Milestones
+- Project boards
+- Collaborator permissions
+- Team development workflow
+
+Mini Projects
+
+1. Fork an open-source repository.
+2. Create a feature branch.
+3. Submit a pull request.
+4. Review another developer's code.
+5. Manage issues for a Flask project.
+
+Assessment
+
+- Explain the fork and pull request workflow.
+- Contribute to an existing project.
+- Review code and resolve feedback.
+
+---
+
+Phase 5 — Advanced Git
+
+Goal: Manage complex Git history and recover from mistakes.
+
+Topics
+
+- Git HEAD
+- Detached HEAD
+- Git stash
+- Git reset
+- Git revert
+- Git rebase
+- Git cherry-pick
+- Git tags
+- Git releases
+- Git reflog
+- Commit history management
+- Recover deleted work
+- Undo incorrect commits
+
+Commands
+
+- "git stash"
+- "git stash pop"
+- "git reset"
+- "git revert"
+- "git rebase"
+- "git cherry-pick"
+- "git tag"
+- "git reflog"
+- "git restore"
+
+Mini Project
+
+Create a broken project history and practise:
+
+- Recovering deleted files.
+- Reverting incorrect commits.
+- Recovering previous versions.
+- Managing feature branches.
+
+Assessment
+
+Recover a damaged Git workflow without losing important project work.
+
+---
+
+Phase 6 — GitHub Engineering and CI/CD
+
+Goal: Automate software testing and deployment.
+
+Topics
+
+- What is CI/CD?
+- Continuous Integration
+- Continuous Delivery
+- Continuous Deployment
+- GitHub Actions
+- Workflow architecture
+- YAML fundamentals
+- Workflow triggers
+- Jobs and steps
+- Runners
+- GitHub Secrets
+- Environment variables
+- Automated testing
+- Build automation
+- Deployment automation
+- Branch protection
+- Dependabot
+
+Mini Projects
+
+1. Automatically run pytest.
+2. Test Flask applications on every push.
+3. Build a Docker image automatically.
+4. Push images to a container registry.
+5. Automate application deployment.
+
+Assessment
+
+Build a GitHub Actions workflow that tests your Flask application whenever code is pushed.
+
+---
+
+Phase 7 — DevOps, Docker and AWS Engineering
+
+Goal: Take applications from local development to production infrastructure.
+
+Part A — Linux and Networking Fundamentals
+
+Topics
+
+- Linux fundamentals
+- Terminal commands
+- Filesystem
+- File permissions
+- Processes
+- Environment variables
+- SSH
+- IP addresses
+- DNS
+- HTTP and HTTPS
+- Ports
+- Firewalls
+- Client-server architecture
+
+Mini Project
+
+Set up and manage a Linux development environment.
+
+Part B — Docker and Containerization
+
+Topics
+
+- What is Docker?
+- Virtual machines vs containers
+- Docker architecture
+- Docker Engine
+- Docker images
+- Docker containers
+- Dockerfile
+- Docker Hub
+- Docker Compose
+- Docker volumes
+- Docker networks
+- Environment variables
+- Container logs
+- Container management
+- Production Docker configuration
+
+Commands
+
+- "docker --version"
+- "docker images"
+- "docker ps"
+- "docker build"
+- "docker run"
+- "docker stop"
+- "docker start"
+- "docker logs"
+- "docker exec"
+- "docker compose up"
+- "docker compose down"
+
+Mini Projects
+
+1. Containerize a Flask application.
+2. Containerize Flask + MySQL.
+3. Configure Docker Compose.
+4. Manage persistent database storage.
+
+Part C — GitHub Actions and Docker CI/CD
+
+Topics
+
+- GitHub Actions architecture
+- Workflow configuration
+- Automated pytest execution
+- Docker image building
+- Docker image tagging
+- Container registry
+- GitHub Container Registry
+- Automated deployment
+- Secrets management
+
+Mini Project
+
+Create a pipeline:
+
+GitHub → Automated Tests → Docker Build → Container Registry.
+
+Part D — AWS Cloud Computing
+
+Topics
+
+- What is Cloud Computing?
+- IaaS, PaaS and SaaS
+- AWS architecture
+- AWS account and billing
+- AWS IAM
+- Users, roles and permissions
+- EC2
+- S3
+- RDS
+- VPC
+- Security Groups
+- Load Balancers
+- CloudWatch
+- Route 53
+- AWS cost management
+- Cloud security fundamentals
+
+Mini Projects
+
+1. Launch a Linux EC2 instance.
+2. Deploy a Flask application.
+3. Store static files in S3.
+4. Connect Flask to AWS RDS.
+5. Configure monitoring with CloudWatch.
+
+Part E — Production Deployment Engineering
+
+Complete workflow
+
+1. Develop application using Flask.
+2. Manage source code using Git.
+3. Host source code on GitHub.
+4. Containerize application using Docker.
+5. Configure MySQL database.
+6. Automate testing with GitHub Actions.
+7. Build and publish Docker images.
+8. Deploy application on AWS EC2.
+9. Connect production database using RDS.
+10. Configure security and environment variables.
+11. Monitor application using CloudWatch.
+12. Maintain and update production versions.
+
+---
+
+Final Capstone Project
+
+Production-Ready Employee Management System
+
+Technology Stack
+
+- Backend: Python + Flask
+- Frontend: HTML + CSS + JavaScript
+- Database: MySQL / AWS RDS
+- Version Control: Git
+- Code Hosting: GitHub
+- Containerization: Docker
+- CI/CD: GitHub Actions
+- Cloud: AWS
+- Hosting: EC2
+- Monitoring: CloudWatch
+
+Required Features
+
+- Authentication and authorization
+- Employee CRUD
+- Search and filtering
+- Dashboard and analytics
+- Database integration
+- Input validation
+- Error handling
+- Automated tests
+- Docker configuration
+- CI/CD pipeline
+- Production deployment
+- Monitoring and logging
+- Documentation
+
+Final Assessment
+
+You must independently demonstrate that you can:
+
+- Manage project versions.
+- Work with branches.
+- Collaborate using pull requests.
+- Recover from Git mistakes.
+- Build Docker containers.
+- Automate application tests.
+- Configure CI/CD.
+- Deploy applications to AWS.
+- Manage production configuration.
+- Monitor and maintain deployed applications.
+
+---
+
+Learning Rules
+
+1. Understand concepts before memorizing commands.
+2. Practise commands in real projects.
+3. Do not blindly copy YouTube projects.
+4. Create errors and learn how to debug them.
+5. Maintain meaningful Git commit history.
+6. Write README documentation.
+7. Build at least one mini project per major phase.
+8. Complete assessments before advancing.
+
+Final Objective: Become capable of independently managing the complete software delivery lifecycle, from local development to production deployment and maintenance.
