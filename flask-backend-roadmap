@@ -141,9 +141,8 @@
 - Backup and restore
 - SQLAlchemy (optional)
 
-- Python modules and packages
-- Flask Blueprints
-- Application factory
+
+
 - Configuration management
 - Environment variables
 - Development and production config
@@ -154,7 +153,6 @@
 - Repository layer
 - Error handlers
 - Logging
-- Reusable functions
 - Pagination architecture
 
 ### Project 2: Restaurant Catalog Website
