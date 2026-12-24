@@ -155,6 +155,24 @@
 - Logging
 - Pagination architecture
 
+
+### Project 1: Contact Management System
+
+**Features**
+- Add contact
+- View all contacts
+- View individual contact
+- Edit contact
+- Delete contact
+- Search by name
+- Search by phone
+- Search by email
+- Validate email and phone
+- Prevent duplicate entries
+- Empty-state message
+- Confirmation before deletion
+
+
 ### Project 2: Restaurant Catalog Website
 
 **Features**
