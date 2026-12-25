@@ -1,0 +1,1048 @@
+FLET FULL-STACK ENGINEERING ROADMAP
+
+Beginner to Advanced | Freelance-Oriented | Flet 1.x
+
+Goal: Become an independent Flet Full-Stack Developer capable of designing, developing, testing, deploying and delivering professional business applications.
+
+Core Technology Stack
+
+- Python
+- Flet 1.x
+- OOP
+- MySQL
+- MySQL Connector
+- SQL
+- REST APIs
+- FastAPI (later)
+- pytest
+- Git and GitHub
+- Docker
+- Cloud Deployment
+
+---
+
+PHASE 0 — ENVIRONMENT AND FLET FUNDAMENTALS
+
+Duration: 3–4 Days
+
+Flet Topics
+
+1. Introduction to Flet architecture
+2. Flet installation and environment setup
+3. Flet CLI
+4. Understanding ft.run()
+5. Understanding main(page)
+6. Page object and application lifecycle
+7. Controls and control hierarchy
+8. Page properties
+9. page.add()
+10. page.update()
+11. Event handlers and callbacks
+12. Imperative UI
+13. Declarative UI fundamentals
+14. Understanding application execution flow
+15. Debugging Flet applications
+
+Python Topics
+
+- Modules and imports
+- Functions
+- Parameters and return values
+- Exception handling
+- Virtual environments
+- pip and requirements.txt
+
+Mini Project
+
+Personal Notes Application
+- Add notes
+- Display notes
+- Edit notes
+- Delete notes
+- Local JSON storage
+
+Major Project
+
+Personal Productivity Application
+- Multiple views
+- Navigation
+- Notes management
+- Task management
+- Settings
+- Reusable components
+
+Architecture
+
+productivity_app/
+- main.py
+- views/
+- components/
+- services/
+- storage/
+- assets/
+- requirements.txt
+
+---
+
+PHASE 1 — FLET UI ENGINEERING
+
+Duration: 7–10 Days
+
+Flet Topics
+
+1. Basic Controls
+- Text
+- Button
+- Icon
+- Image
+- TextField
+- Checkbox
+- Radio
+- Dropdown
+- Switch
+- ProgressBar
+- ProgressRing
+
+2. Layout Controls
+- Container
+- Row
+- Column
+- Stack
+- GridView
+- ListView
+- ResponsiveRow
+- Card
+- Divider
+- SafeArea
+- Expand and alignment
+
+3. Input and Forms
+- Text input
+- Password input
+- Dropdown selection
+- Form validation
+- Required fields
+- Input formatting
+- Form submission
+
+4. Navigation
+- Page navigation
+- Views
+- NavigationBar
+- NavigationRail
+- Sidebar
+- Routing fundamentals
+- Back navigation
+
+5. UI Components
+- Dialogs
+- Bottom sheets
+- Snackbars
+- Alerts
+- DataTable
+- Tabs
+- Tooltips
+- Reusable components
+
+6. Professional UI
+- Themes
+- Colors
+- Typography
+- Responsive design
+- Adaptive layouts
+- Dark and light modes
+- Component composition
+
+7. Flet State and Events
+- Event handlers
+- Control state
+- State updates
+- Declarative components
+- Dynamic UI rendering
+- Event-driven programming
+
+Mini Project
+
+Employee Registration Interface
+- Registration form
+- Validation
+- Department selection
+- Employee list
+- Edit and delete interface
+
+Major Project
+
+Professional Business Dashboard UI
+- Sidebar
+- Navbar
+- Dashboard cards
+- Data tables
+- Search interface
+- Profile page
+- Settings
+- Responsive layout
+
+---
+
+PHASE 2 — PYTHON OOP AND APPLICATION ARCHITECTURE
+
+Duration: 7–10 Days
+
+Python Topics
+1. Classes and objects
+2. Constructors
+3. Instance and class attributes
+4. Methods
+5. Encapsulation
+6. Inheritance
+7. Polymorphism
+8. Abstraction
+9. Composition
+10. Properties
+11. Static methods
+12. Class methods
+13. Modules and packages
+14. Exception handling
+15. Logging
+16. Configuration management
+
+Architecture Topics
+- Separation of concerns
+- MVC fundamentals
+- Service layer
+- Repository pattern
+- Models
+- Dependency injection fundamentals
+- Application configuration
+- Reusable business logic
+
+Flet Topics
+
+- Connecting UI to service methods
+- Separating UI from business logic
+- Passing data between views
+- Reusable view components
+- Event-to-service execution
+- Updating UI from service results
+- Managing application state
+
+Mini Project
+
+JSON Contact Management System
+
+- Create contact
+- Read contact
+- Update contact
+- Delete contact
+- Search contact
+- JSON persistence
+
+Major Project
+
+Modular Employee Management System
+
+Architecture:
+
+employee_system/
+
+- main.py
+- config/
+- views/
+- components/
+- models/
+- services/
+- repositories/
+- storage/
+- tests/
+
+Request flow:
+
+Flet UI
+-> Service
+-> Repository
+-> JSON Storage
+-> Return Result
+-> Update UI
+
+---
+
+PHASE 3 — DATABASE ENGINEERING AND SQL
+
+Duration: 10–14 Days
+
+PART A — Database Design on Paper
+
+1. Database fundamentals
+2. Entities and attributes
+3. Primary keys
+4. Foreign keys
+5. Candidate keys
+6. Composite keys
+7. Unique constraints
+8. One-to-one relationships
+9. One-to-many relationships
+10. Many-to-many relationships
+11. Cardinality
+12. ER diagrams
+13. Normalization
+14. 1NF, 2NF and 3NF
+15. Referential integrity
+16. Database schema design
+
+PART B — SQL
+
+Basic SQL
+
+- CREATE
+- INSERT
+- SELECT
+- WHERE
+- UPDATE
+- DELETE
+- ORDER BY
+- LIMIT
+
+Intermediate SQL
+
+- AND, OR, NOT
+- IN
+- BETWEEN
+- LIKE
+- DISTINCT
+- Aggregate functions
+- GROUP BY
+- HAVING
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+
+Advanced SQL
+
+- Subqueries
+- Nested queries
+- Views
+- Indexes
+- Transactions
+- COMMIT
+- ROLLBACK
+- Constraints
+- Query optimization
+- EXPLAIN
+
+PART C — MySQL Integration
+
+Python and MySQL Connector
+
+- Installing MySQL Connector
+- Connecting to MySQL
+- Creating connections
+- Cursor management
+- Executing SQL
+- Parameterized queries
+- Fetchone and fetchall
+- Insert and update operations
+- Delete operations
+- Commit and rollback
+- Connection management
+- Connection pooling
+- SQL error handling
+
+Flet Topics
+
+- Displaying database records
+- Dynamic DataTable
+- Search from MySQL
+- CRUD through Flet forms
+- Refreshing database data
+- Database loading states
+- Displaying SQL errors
+- Pagination fundamentals
+
+Mini Project
+
+Library Database System
+
+Design:
+
+- Books
+- Members
+- Categories
+- Borrow records
+
+Steps:
+
+1. Draw ER diagram.
+2. Define relationships.
+3. Normalize tables.
+4. Write schema.sql.
+5. Implement SQL queries.
+6. Connect Python.
+7. Build Flet interface.
+
+Major Project
+
+Inventory Management System
+
+Features:
+
+- Product management
+- Category management
+- Supplier management
+- Stock in/out
+- Low-stock alerts
+- Search and filtering
+- Inventory reports
+- Transaction history
+
+Architecture:
+
+inventory_system/
+
+- main.py
+- config/
+- database/
+  - connection.py
+  - schema.sql
+- models/
+- repositories/
+- services/
+- views/
+- components/
+- tests/
+
+Request flow:
+
+Flet UI
+-> Product Service
+-> Product Repository
+-> MySQL
+-> Return Data
+-> Update UI
+
+---
+
+PHASE 4 — AUTHENTICATION AND AUTHORIZATION
+
+Duration: 7–10 Days
+
+Flet Topics
+
+- Login interface
+- Registration interface
+- Password TextField
+- Form validation
+- Navigation after login
+- Protected views
+- Session-aware UI
+- Logout handling
+- Error notifications
+- Loading states
+
+Python Topics
+
+- Password hashing
+- Secure credential validation
+- Session management
+- Authentication services
+- Authorization services
+- Exception handling
+
+SQL Topics
+
+- Users table
+- Roles table
+- Permissions table
+- User-role relationships
+- Foreign keys
+- Unique email constraints
+- Parameterized queries
+- Audit logs
+
+Security Topics
+
+- Authentication vs authorization
+- Role-based access control
+- Owner permissions
+- Employee permissions
+- Admin permissions
+- SQL injection prevention
+- Password security
+- Session expiry
+- Protected operations
+
+Mini Project
+
+Login and Registration System
+
+- Register
+- Login
+- Logout
+- Password hashing
+- MySQL persistence
+
+Major Project
+
+Multi-user Employee Management System
+
+Features:
+
+- Owner dashboard
+- Employee dashboard
+- Admin dashboard
+- User permissions
+- Protected functionality
+- Account management
+- Audit history
+
+---
+
+PHASE 5 — ADVANCED FLET BUSINESS APPLICATIONS
+
+Duration: 14 Days
+
+Flet Topics
+
+Data Management
+
+- Advanced DataTable
+- Dynamic rows
+- Sorting
+- Pagination
+- Filtering
+- Search
+- Selection
+- CRUD interfaces
+
+Advanced UI
+
+- Advanced dialogs
+- Tabs
+- Responsive layouts
+- Custom reusable controls
+- Themes
+- Dynamic navigation
+- Application settings
+
+File Handling
+
+- FilePicker
+- File upload
+- File download
+- Image selection
+- CSV export
+- Excel export
+- PDF generation
+
+Charts and Analytics
+
+- Flet Charts
+- Bar charts
+- Line charts
+- Pie charts
+- Financial summaries
+- Dashboard analytics
+
+Advanced Programming
+
+- Async programming
+- Background tasks
+- Notifications
+- Loading indicators
+- Error states
+- Long-running operations
+
+Python Topics
+
+- File handling
+- CSV
+- JSON
+- Pandas fundamentals
+- Datetime
+- Data processing
+- Report generation
+
+SQL Topics
+
+- Advanced JOINs
+- Aggregation
+- Reporting queries
+- Index optimization
+- Transaction management
+- Historical records
+
+Mini Project
+
+Expense Tracker
+
+- Income
+- Expenses
+- Categories
+- Monthly filters
+- Charts
+- CSV export
+
+Major Project
+
+Complete Business Management System
+
+Modules:
+
+1. Dashboard
+2. Customer management
+3. Employee management
+4. Product management
+5. Inventory
+6. Sales
+7. Purchases
+8. Invoices
+9. Expenses
+10. Reports
+11. User permissions
+
+---
+
+PHASE 6 — REST API AND EXTERNAL INTEGRATION
+
+Duration: 10 Days
+
+Flet Topics
+
+- HTTP integration
+- Async HTTP requests
+- API data rendering
+- JSON response handling
+- API loading states
+- Error handling
+- External service integration
+- Token-based API requests
+
+API Topics
+
+- HTTP fundamentals
+- GET
+- POST
+- PUT
+- PATCH
+- DELETE
+- JSON
+- REST architecture
+- HTTP status codes
+- API authentication
+- API tokens
+- API validation
+- Webhooks fundamentals
+
+Python Topics
+
+- Async and await
+- HTTP client libraries
+- JSON serialization
+- Exception handling
+- API service classes
+
+Mini Project
+
+Weather and Currency Dashboard
+
+- External API integration
+- Search
+- Refresh
+- API error handling
+- Dynamic data rendering
+
+Major Project
+
+CRM with External Integrations
+
+- Customer management
+- Follow-up reminders
+- Email notifications
+- Sales pipeline
+- External API integration
+- Reports
+
+Additional Backend
+
+Learn FastAPI fundamentals:
+
+- Routes
+- Request and response
+- Pydantic validation
+- Authentication
+- Database integration
+- API documentation
+
+Architecture:
+
+Flet Application
+-> REST API
+-> FastAPI
+-> Service Layer
+-> Repository Layer
+-> MySQL
+
+---
+
+PHASE 7 — TESTING AND DEBUGGING
+
+Duration: 7–10 Days
+
+Flet Topics
+
+- UI testing fundamentals
+- Event testing
+- Form validation testing
+- Navigation testing
+- Application error handling
+- State behavior testing
+
+Python Topics
+
+- pytest
+- Test functions
+- Fixtures
+- Assertions
+- Mocking
+- Test organization
+- Exception testing
+
+Database Topics
+
+- Repository testing
+- Integration testing
+- Test database
+- Transaction rollback
+- Constraint testing
+- SQL error testing
+
+Engineering Topics
+
+- Unit testing
+- Integration testing
+- Regression testing
+- Edge cases
+- Logging
+- Performance profiling
+- Security testing
+
+Mini Project
+
+Test Existing Inventory Module
+
+Test:
+
+- Create
+- Update
+- Delete
+- Duplicate records
+- Invalid inputs
+- Database failures
+
+Major Project
+
+Production-Ready Inventory System
+
+- Automated tests
+- Error logging
+- Validation
+- Database backup
+- Permission testing
+- Performance improvements
+
+---
+
+PHASE 8 — DEPLOYMENT AND FREELANCE DELIVERY
+
+Duration: 10–14 Days
+
+Flet Topics
+
+- Flet application packaging
+- Desktop executable fundamentals
+- Web deployment
+- Android packaging fundamentals
+- Application configuration
+- Production environment
+- Static assets
+- Release management
+
+Git and GitHub
+
+- Git init
+- Git add
+- Git commit
+- Git push
+- Branches
+- Pull requests
+- README
+- Version control
+
+Docker Topics
+
+- Containers
+- Images
+- Dockerfile
+- Docker Compose
+- Environment variables
+- MySQL container
+- Application container
+
+Deployment Topics
+
+- Cloud fundamentals
+- Server deployment
+- Database deployment
+- Domain
+- SSL
+- Backups
+- Monitoring
+- Maintenance
+- Application updates
+
+Mini Project
+
+Deploy Expense Tracker
+
+- GitHub
+- Documentation
+- Production configuration
+- Database setup
+- Deployment
+- User guide
+
+Major Project
+
+Complete Client Delivery
+
+Deliver:
+
+- Professional Flet UI
+- MySQL database
+- Authentication
+- Permissions
+- CRUD
+- Reporting
+- Automated tests
+- Deployment
+- Documentation
+- Client handover
+- Maintenance instructions
+
+---
+
+PHASE 9 — ADVANCED ENGINEERING AND SCALABILITY
+
+Duration: Advanced specialization
+
+Flet Topics
+
+- Advanced state management
+- Complex navigation
+- Reusable component systems
+- Async UI workflows
+- Advanced responsive design
+- Large application organization
+- Performance optimization
+
+Python Topics
+
+- Advanced OOP
+- SOLID principles
+- Design patterns
+- Dependency injection
+- Clean architecture
+- Background processing
+- Concurrency
+
+Database Topics
+
+- Multi-tenant database design
+- Database migrations
+- Advanced indexes
+- Caching
+- Query optimization
+- Transaction isolation
+- Data isolation
+
+Infrastructure Topics
+
+- CI/CD
+- Monitoring
+- Cloud storage
+- Logging systems
+- API rate limiting
+- Security hardening
+
+Mini Project
+
+Multi-tenant Customer Database
+
+Major Project
+
+SaaS Business Management Platform
+
+Features:
+
+- Multiple companies
+- Company-specific accounts
+- Data isolation
+- Subscription plans
+- Role-based access
+- Central administration
+- Analytics
+
+---
+
+MASTER ARCHITECTURE
+
+business_application/
+|
+|-- main.py
+|
+|-- config/
+|   |-- settings.py
+|   |-- environment.py
+|
+|-- database/
+|   |-- connection.py
+|   |-- schema.sql
+|   |-- migrations/
+|
+|-- models/
+|
+|-- repositories/
+|
+|-- services/
+|
+|-- views/
+|
+|-- components/
+|
+|-- assets/
+|
+|-- tests/
+|
+|-- requirements.txt
+|-- Dockerfile
+|-- docker-compose.yml
+|-- README.md
+
+Layer Responsibilities
+
+Views:
+
+- Display UI
+- Receive user input
+- Trigger services
+
+Components:
+
+- Reusable UI elements
+- Tables
+- Navigation
+- Forms
+
+Services:
+
+- Business logic
+- Validation
+- Permission checks
+- Application workflows
+
+Repositories:
+
+- SQL queries
+- Database CRUD
+- Data retrieval
+
+Models:
+
+- Data representation
+- Domain structures
+
+Database:
+
+- Persistent storage
+- Relationships
+- Constraints
+
+Tests:
+
+- Unit tests
+- Integration tests
+- Edge cases
+
+---
+
+FREELANCE PORTFOLIO PROJECTS
+
+Build these projects using the knowledge gained from the phases.
+
+1. Customer Management System
+2. Inventory Management System
+3. Employee Management System
+4. Billing and Invoice System
+5. Expense Tracking System
+6. Business Management Dashboard
+7. CRM Application
+
+Target clients:
+
+- Retail shops
+- Small businesses
+- Wholesalers
+- Agencies
+- Service providers
+- Local companies
+
+---
+
+PHASE EXAMINATION SYSTEM
+
+Every phase must end with an examination.
+
+Assessment| Marks
+Concept understanding| 20
+Architecture explanation| 20
+Practical coding| 30
+SQL/database design| 15
+Debugging and edge cases| 15
+Total| 100
+
+Passing score: 80/100.
+
+Do not advance until the phase is passed.
+
+Rules
+
+1. Learn one concept at a time.
+2. Understand why before memorizing syntax.
+3. Build small features independently.
+4. Explain the execution flow.
+5. Draw architecture before coding.
+6. Design databases on paper first.
+7. Review and debug your own code.
+8. Complete mini projects.
+9. Complete the major project.
+10. Pass the phase examination.
+
+---
+
+FINAL ENGINEERING GOAL
+
+Become capable of independently:
+
+- Understanding client requirements.
+- Designing database schemas.
+- Creating ER diagrams.
+- Building Flet interfaces.
+- Writing Python business logic.
+- Structuring modular applications.
+- Implementing MySQL CRUD.
+- Building authentication and permissions.
+- Integrating external APIs.
+- Testing and debugging.
+- Deploying applications.
+- Delivering professional software to paying clients.
+
+Core principle: Don't become a tutorial-dependent developer. Become an engineer who can turn business requirements into working software.
