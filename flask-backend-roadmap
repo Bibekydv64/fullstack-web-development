@@ -129,6 +129,7 @@
 - MySQL Connector
 - Database connections
 - CRUD with MySQL
+--------------------------------COMPLETED-------------------------------------------------
 - SQL joins
 - Transactions
 - Parameterized queries
@@ -140,7 +141,6 @@
 - Database migrations
 - Backup and restore
 - SQLAlchemy (optional)
-
 
 
 - Configuration management
